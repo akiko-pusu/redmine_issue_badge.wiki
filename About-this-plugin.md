@@ -3,5 +3,5 @@ This is a plugin to show the number of assigned issues with badge on top menu.
 
 Screenshot:
 
-![バッジをクリックしたら、５件分を表示します](wiki/img/issue_badge_screenshot.jpg)
+![バッジをクリックしたら、５件分を表示します](img/issue_badge_screenshot.jpg)
 
