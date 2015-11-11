@@ -11,4 +11,5 @@ Feedback appreciated!
 
 ### Demo site:
 
-http://redmine-akiko.ruby.iijgio.com (Please login following the account information on banner message.)
+- http://redmine-akiko.ruby.iijgio.com
+ - Please login following the account information on banner message.
