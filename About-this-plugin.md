@@ -8,3 +8,7 @@ This is a plugin to show the number of assigned issues with badge on top menu.
 
 Please see README.rdoc.
 Feedback appreciated!
+
+### Demo site:
+
+http://redmine-akiko.ruby.iijgio.com (Please login following the account information on banner message.)
