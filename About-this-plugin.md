@@ -13,3 +13,7 @@ Feedback appreciated!
 
 - http://redmine-akiko.ruby.iijgio.com
  - Please login following the account information on banner message.
+
+### Build 
+
+Status: [![Build Status](https://drone.io/bitbucket.org/akiko_pusu/redmine_issue_templates/status.png)](https://drone.io/bitbucket.org/akiko_pusu/redmine_issue_templates/latest)
