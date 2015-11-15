@@ -16,4 +16,4 @@ Feedback appreciated!
 
 ### Build 
 
-Status: [![Build Status](https://drone.io/github.com/akiko-pusu/redmine_issue_badge/status.png)](https://drone.io/github.com/akiko-pusu/redmine_issue_badge/latest)(https://drone.io/bitbucket.org/akiko_pusu/redmine_issue_templates/latest) (at drone.io)
+Status: [![Build Status](https://drone.io/github.com/akiko-pusu/redmine_issue_badge/status.png)](https://drone.io/github.com/akiko-pusu/redmine_issue_badge/latest) (at drone.io)
