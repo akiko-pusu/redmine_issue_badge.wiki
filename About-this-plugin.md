@@ -11,11 +11,6 @@ Plugin info: http://www.redmine.org/plugins/redmine_issue_badge
 Please see README.rdoc.
 Feedback appreciated!
 
-### Demo site:
-
-- http://redmine-akiko.ruby.iijgio.com
- - Please login following the account information on banner message.
-
 ### Build 
 
-Status: [![Build Status](https://drone.io/github.com/akiko-pusu/redmine_issue_badge/status.png)](https://drone.io/github.com/akiko-pusu/redmine_issue_badge/latest) (at drone.io)
+[![Circle CI](https://circleci.com/gh/akiko-pusu/redmine_issue_badge/tree/master.svg?style=shield&circle-token=156d098f75b4142fead83e9e4bd5871257acf3be)]
